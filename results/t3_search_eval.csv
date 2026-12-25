@@ -1,0 +1,8 @@
+test_case,detected_rot,true_words_found,uncertain_words,false_positives,mean_conf
+example_1_input_0deg,0,8/8,0,0/10,0.981
+example_1_input_90deg,270,8/8,0,0/10,0.981
+example_1_input_180deg,180,8/8,0,0/10,0.979
+example_1_input_270deg,90,8/8,0,0/10,0.98
+example_1_noise_sigma20,0,8/8,0,0/10,0.982
+example_1_noise_sigma35,0,8/8,0,0/10,0.982
+example_1_noise_sigma50,0,8/8,0,0/10,0.984

@@ -1,0 +1,7 @@
+case,grid_found,correct,reason
+blank surface,False,True,no quadrilateral
+text page,False,True,no regular grid (cols=1 out of range)
+text page (tilted),False,True,no regular grid (cols=1 out of range)
+random noise,False,True,no quadrilateral
+empty frame,False,True,no regular grid (cols=1 out of range)
+control: real grid,True,True,

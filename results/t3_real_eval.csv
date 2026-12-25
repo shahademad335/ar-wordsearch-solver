@@ -1,0 +1,17 @@
+file,kind,grid_size,rot_deg,top1_correct,total_cells,top1_acc,top3_acc,exact_words,uncertain_words,total_found,robot_fp,solve_ms
+example_1.png,example,10x10,0,100,100,100.0,100.0,8,0,8,False,63.02
+example_2.jpg,example,12x12,0,144,144,100.0,100.0,8,0,8,False,90.84
+snap_20261214_205518_037.png,snapshot,10x10,0,100,100,100.0,100.0,8,0,8,False,63.68
+snap_20261214_205541_286.png,snapshot,10x10,90,100,100,100.0,100.0,8,0,8,False,60.75
+snap_20261214_205550_499.png,snapshot,10x10,180,100,100,100.0,100.0,8,0,8,False,61.32
+snap_20261214_205601_236.png,snapshot,10x10,180,99,100,99.0,100.0,7,1,8,False,62.08
+snap_20261214_205621_233.png,snapshot,10x10,0,99,100,99.0,100.0,7,1,8,False,60.94
+snap_20261214_205631_488.png,snapshot,10x10,90,100,100,100.0,100.0,8,0,8,False,64.78
+snap_20261214_205639_391.png,snapshot,10x10,90,94,100,94.0,98.0,7,1,8,False,65.78
+snap_20261214_205651_327.png,snapshot,10x10,180,98,100,98.0,100.0,6,2,8,False,62.07
+snap_20261214_205719_856.png,snapshot,10x10,270,98,100,98.0,100.0,7,1,8,False,63.14
+snap_20261214_210539_916.png,snapshot,10x10,180,100,100,100.0,100.0,8,0,8,False,62.17
+snap_20261214_210547_451.png,snapshot,10x10,180,99,100,99.0,100.0,7,1,8,False,60.92
+snap_20261214_210549_806.png,snapshot,10x10,180,100,100,100.0,100.0,8,0,8,False,61.0
+snap_20261215_140434_931.png,snapshot,10x10,0,98,100,98.0,100.0,6,2,8,False,62.37
+snap_20261215_140518_533.png,snapshot,10x10,0,98,100,98.0,100.0,7,1,8,False,66.47

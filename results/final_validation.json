@@ -1,0 +1,481 @@
+{
+  "8": {
+    "state": "TRACK",
+    "shape": [
+      8,
+      8
+    ],
+    "found": {
+      "CURLL": true,
+      "FCNZT": true,
+      "NDVLN": true,
+      "UQKVO": true,
+      "ZZZZZZZZ": false
+    }
+  },
+  "16": {
+    "state": "TRACK",
+    "shape": [
+      16,
+      16
+    ],
+    "found": {
+      "CURLL": true,
+      "NDVLN": true,
+      "COXBW": true,
+      "RUTFJ": true,
+      "ZZZZZZZZ": false
+    }
+  },
+  "10": {
+    "state": "TRACK",
+    "shape": [
+      10,
+      10
+    ],
+    "found": {
+      "CURLL": true,
+      "NZTTS": true,
+      "NJEYU": true,
+      "LFCOX": true,
+      "ZZZZZZZZ": false
+    }
+  },
+  "tilt": [
+    {
+      "angle": 0,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 1,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 2,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 3,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 4,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 5,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 6,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 7,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 8,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 9,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 10,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 11,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 12,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 13,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 14,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 15,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 16,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 17,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 18,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 19,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 20,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 21,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 22,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 23,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 24,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 25,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 26,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 27,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 28,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 29,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 30,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 31,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 32,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 33,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 34,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 35,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 36,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 37,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 38,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 39,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 40,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 41,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 42,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 43,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 44,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 45,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 46,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 47,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 48,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 49,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 50,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 51,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 52,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 53,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 54,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 55,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 56,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 57,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 58,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 59,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 60,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 61,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 62,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 63,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 64,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 65,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 66,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 67,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 68,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 69,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 70,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 71,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 72,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 73,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 74,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 75,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 76,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 77,
+      "state": "TRACK",
+      "hidden": 1
+    },
+    {
+      "angle": 78,
+      "state": "TRACK",
+      "hidden": 3
+    },
+    {
+      "angle": 79,
+      "state": "TRACK",
+      "hidden": 0
+    },
+    {
+      "angle": 80,
+      "state": "TRACK",
+      "hidden": 1
+    },
+    {
+      "angle": 81,
+      "state": "TRACK",
+      "hidden": 5
+    },
+    {
+      "angle": 82,
+      "state": "TRACK",
+      "hidden": 2
+    },
+    {
+      "angle": 83,
+      "state": "TRACK",
+      "hidden": 2
+    },
+    {
+      "angle": 84,
+      "state": "TRACK",
+      "hidden": 15
+    },
+    {
+      "angle": 85,
+      "state": "TRACK",
+      "hidden": 14
+    },
+    {
+      "angle": 86,
+      "state": "LOST",
+      "hidden": 0
+    }
+  ]
+}

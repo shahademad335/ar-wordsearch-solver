@@ -1,0 +1,66 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "App: webcam",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "ar_wordsearch",
+      "args": [
+        "--source",
+        "0",
+        "--words",
+        "data/examples/words.txt",
+        "--debug"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "App: example images",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "ar_wordsearch",
+      "args": [
+        "--source",
+        "data/examples",
+        "--words",
+        "data/examples/words.txt",
+        "--debug"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "App: my snapshots",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "ar_wordsearch",
+      "args": [
+        "--source",
+        "data/snapshots",
+        "--words",
+        "data/examples/words.txt",
+        "--debug"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Experiments: run all (T1)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "experiments.run_all",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Experiments: grid (T2)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "experiments.grid_eval",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+dataset,mode,top1_acc,top3_acc,confusable_acc,O_acc,Q_acc,D_acc,I_acc,L_acc,U_acc,V_acc,C_acc,G_acc
+real_1644_cells,raw_template_only,98.91,99.88,99.28,91.7,100.0,98.8,100.0,100.0,100.0,100.0,100.0,97.0
+real_1644_cells,with_secondary_features,98.97,99.88,99.4,97.2,100.0,100.0,100.0,100.0,100.0,100.0,100.0,95.5
+synthetic_balanced_1560,raw_template_only,99.29,99.94,99.09,95.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0
+synthetic_balanced_1560,with_secondary_features,99.49,100.0,99.55,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0

@@ -1,0 +1,18 @@
+file,cell,rot_deg,true_letter,pred_letter,pred_conf,top3_candidates,holes,aspect_ratio,diagnosis
+snap_20261214_205601_236.png,"(3,6)",180,M,N,0.768,N:0.768 | M:0.749 | W:0.739,0,1.05,Camera tilt/perspective compressed inner diagonal strokes of M into N/W shape
+snap_20261214_205621_233.png,"(3,6)",0,M,N,0.813,N:0.813 | M:0.774 | H:0.772,0,1.0,Camera tilt/perspective compressed inner diagonal strokes of M into N/W shape
+snap_20261214_205639_391.png,"(5,6)",90,S,Q,0.843,Q:0.843 | A:0.755 | B:0.754,1,0.65,"Thick Otsu binarization pinched curved gap under tilt, raising NCC overlap with O/Q"
+snap_20261214_205639_391.png,"(6,7)",90,S,Q,0.793,Q:0.793 | S:0.755 | I:0.729,0,0.65,"Thick Otsu binarization pinched curved gap under tilt, raising NCC overlap with O/Q"
+snap_20261214_205639_391.png,"(6,8)",90,S,B,0.815,B:0.815 | Q:0.796 | N:0.786,0,0.72,"Thick Otsu binarization pinched curved gap under tilt, raising NCC overlap with O/Q"
+snap_20261214_205639_391.png,"(6,9)",90,S,Q,0.825,Q:0.825 | S:0.773 | G:0.749,0,0.65,"Thick Otsu binarization pinched curved gap under tilt, raising NCC overlap with O/Q"
+snap_20261214_205639_391.png,"(7,4)",90,G,Q,0.924,Q:0.924 | O:0.844 | G:0.833,1,0.88,"Thick Otsu binarization pinched curved gap under tilt, raising NCC overlap with O/Q"
+snap_20261214_205639_391.png,"(8,5)",90,B,D,0.834,D:0.834 | B:0.828 | N:0.789,0,0.79,"Blur/low contrast reduced inner holes of B, favoring single-hole D"
+snap_20261214_205651_327.png,"(3,6)",180,M,N,0.783,N:0.783 | M:0.755 | H:0.732,0,1.1,Camera tilt/perspective compressed inner diagonal strokes of M into N/W shape
+snap_20261214_205651_327.png,"(4,2)",180,M,N,0.783,N:0.783 | M:0.777 | H:0.763,0,1.1,Camera tilt/perspective compressed inner diagonal strokes of M into N/W shape
+snap_20261214_205719_856.png,"(4,7)",270,O,Q,0.942,Q:0.942 | O:0.876 | D:0.867,1,0.92,Corner shadow/noise artifact in bottom-right corner resembled Q tail
+snap_20261214_205719_856.png,"(7,4)",270,G,Q,0.947,Q:0.947 | G:0.844 | O:0.841,1,0.88,"Thick Otsu binarization pinched curved gap under tilt, raising NCC overlap with O/Q"
+snap_20261214_210547_451.png,"(3,6)",180,M,N,0.783,N:0.783 | M:0.765 | H:0.742,0,1.05,Camera tilt/perspective compressed inner diagonal strokes of M into N/W shape
+snap_20261215_140434_931.png,"(3,6)",0,M,N,0.825,N:0.825 | M:0.789 | H:0.767,0,0.91,Camera tilt/perspective compressed inner diagonal strokes of M into N/W shape
+snap_20261215_140434_931.png,"(4,2)",0,M,N,0.767,N:0.767 | M:0.741 | H:0.725,0,1.1,Camera tilt/perspective compressed inner diagonal strokes of M into N/W shape
+snap_20261215_140518_533.png,"(1,1)",0,G,Q,0.875,Q:0.875 | G:0.858 | O:0.819,0,0.79,"Thick Otsu binarization pinched curved gap under tilt, raising NCC overlap with O/Q"
+snap_20261215_140518_533.png,"(3,0)",0,M,W,0.815,W:0.815 | M:0.799 | N:0.794,0,0.86,Camera tilt/perspective compressed inner diagonal strokes of M into N/W shape

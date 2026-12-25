@@ -1,0 +1,60 @@
+{
+  "frames": 100,
+  "median_fps": 7.013188306665063,
+  "track_median_fps": 6.540603083838572,
+  "resolutions": [
+    [
+      1240,
+      1754
+    ]
+  ],
+  "detection_ratio": 0.01,
+  "reads": 3,
+  "searches": 1,
+  "builds": 1,
+  "stages": {
+    "capture": {
+      "median_ms": 0.004,
+      "mean_ms": 0.575,
+      "p95_ms": 0.02,
+      "count": 100
+    },
+    "preprocess": {
+      "median_ms": 7.084,
+      "mean_ms": 7.496,
+      "p95_ms": 10.231,
+      "count": 100
+    },
+    "detect_track": {
+      "median_ms": 18.588,
+      "mean_ms": 25.877,
+      "p95_ms": 70.964,
+      "count": 100
+    },
+    "display": {
+      "median_ms": 10.729,
+      "mean_ms": 11.422,
+      "p95_ms": 14.581,
+      "count": 100
+    },
+    "read_vote": {
+      "median_ms": 171.015,
+      "mean_ms": 202.273,
+      "p95_ms": 320.787,
+      "count": 3
+    },
+    "search": {
+      "median_ms": 2.482,
+      "mean_ms": 2.482,
+      "p95_ms": 2.482,
+      "count": 1
+    },
+    "render_project": {
+      "median_ms": 99.163,
+      "mean_ms": 101.748,
+      "p95_ms": 117.944,
+      "count": 66
+    }
+  },
+  "source": "data/examples/wordsearch_16x16.png"
+}

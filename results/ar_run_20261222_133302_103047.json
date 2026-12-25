@@ -1,0 +1,60 @@
+{
+  "frames": 3759,
+  "median_fps": 21.74456657641664,
+  "track_median_fps": 20.425754425175892,
+  "resolutions": [
+    [
+      1280,
+      720
+    ]
+  ],
+  "detection_ratio": 0.29263101888800214,
+  "reads": 39,
+  "searches": 4,
+  "builds": 1,
+  "stages": {
+    "capture": {
+      "median_ms": 4.588,
+      "mean_ms": 13.564,
+      "p95_ms": 43.837,
+      "count": 3759
+    },
+    "preprocess": {
+      "median_ms": 1.883,
+      "mean_ms": 1.946,
+      "p95_ms": 2.586,
+      "count": 3759
+    },
+    "detect_track": {
+      "median_ms": 5.774,
+      "mean_ms": 5.341,
+      "p95_ms": 8.873,
+      "count": 3759
+    },
+    "display": {
+      "median_ms": 4.559,
+      "mean_ms": 4.435,
+      "p95_ms": 5.633,
+      "count": 3759
+    },
+    "read_vote": {
+      "median_ms": 117.312,
+      "mean_ms": 96.002,
+      "p95_ms": 139.022,
+      "count": 39
+    },
+    "search": {
+      "median_ms": 1.187,
+      "mean_ms": 1.013,
+      "p95_ms": 1.407,
+      "count": 5
+    },
+    "render_project": {
+      "median_ms": 28.164,
+      "mean_ms": 28.205,
+      "p95_ms": 31.458,
+      "count": 1412
+    }
+  },
+  "source": "0"
+}

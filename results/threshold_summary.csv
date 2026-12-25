@@ -1,0 +1,6 @@
+lighting,otsu,adaptive,clahe+otsu
+even,0.924,0.905,0.876
+gradient_40%,0.918,0.914,0.872
+gradient_70%,0.508,0.92,0.56
+shadow_60%,0.415,0.916,0.375
+gradient+shadow,0.248,0.922,0.355

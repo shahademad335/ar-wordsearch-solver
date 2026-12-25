@@ -1,0 +1,42 @@
+{
+  "frames": 59,
+  "median_fps": 32.82767773871267,
+  "track_median_fps": 0.0,
+  "resolutions": [
+    [
+      1280,
+      720
+    ]
+  ],
+  "detection_ratio": 1.0,
+  "reads": 0,
+  "searches": 0,
+  "builds": 0,
+  "stages": {
+    "capture": {
+      "median_ms": 22.057,
+      "mean_ms": 41.986,
+      "p95_ms": 44.16,
+      "count": 59
+    },
+    "preprocess": {
+      "median_ms": 2.525,
+      "mean_ms": 2.705,
+      "p95_ms": 3.52,
+      "count": 59
+    },
+    "detect_track": {
+      "median_ms": 1.021,
+      "mean_ms": 1.029,
+      "p95_ms": 1.259,
+      "count": 59
+    },
+    "display": {
+      "median_ms": 1.987,
+      "mean_ms": 2.675,
+      "p95_ms": 3.188,
+      "count": 59
+    }
+  },
+  "source": "0"
+}
